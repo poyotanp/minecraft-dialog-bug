@@ -1,0 +1,15 @@
+{
+  "id": "minecraft-dialog-bug",
+  "name": "minecraft-dialog-bug",
+  "version": "${version}",
+  "main": "moe.poyo.minecraftDialogBug.MinecraftDialogBug",
+  "authors": [
+    "poyotanp"
+  ],
+  "dependencies": [
+    {
+      "id": "packetevents",
+      "optional": false
+    }
+  ]
+}
